@@ -11,6 +11,7 @@
   --soft: #4c606a;
   --edge: clamp(20px, 4.4vw, 200px);
   --t: clamp(17px, 0.8vw + 7.5px, 40px);
+  --small: 0.86em;
   --h2: clamp(38px, 4.7vw, 190px);
   --name: 'Ysabeau Variable', 'Gill Sans', 'Optima', sans-serif;
 }
@@ -28,7 +29,7 @@ button { cursor: pointer; }
 :focus-visible { outline: 3px solid var(--lamp); outline-offset: 3px; box-shadow: 0 0 0 3px var(--night); }
 .skip { position: fixed; z-index: 20; top: 8px; left: 8px; padding: 10px 16px; background: var(--night); color: #fff; transform: translateY(-200%); }
 .skip:focus { transform: none; }
-.fine { font-size: 0.86em; line-height: 1.5; }
+.fine { font-size: var(--small); line-height: 1.5; }
 
 .btn { display: inline-block; border: 0; padding: 0.78em 1.35em 0.84em; background: var(--lamp); color: var(--deep); font-weight: 620; line-height: 1.2; text-decoration: none; border-radius: 3px; transition: background 0.2s; }
 .btn:hover { background: #ffcb7e; }
@@ -67,7 +68,7 @@ h1 { width: max-content; font-size: min(19.5vw, 40vh); font-weight: 400; line-he
 .day-dates { position: absolute; left: var(--edge); bottom: clamp(20px, 4.4vh, 96px); display: flex; align-items: stretch; background: var(--paper); color: var(--ink); text-decoration: none; border-radius: 3px; overflow: hidden; line-height: 1.25; }
 .day-dates span { display: grid; padding: 0.75em 1.5em 0.8em 1.2em; min-width: 9.2em; }
 .day-dates span + span { border-left: 1px solid #cfc5cb; }
-.day-dates i { font-style: normal; font-size: 0.86em; color: var(--soft); }
+.day-dates i { font-style: normal; font-size: var(--small); color: var(--soft); }
 .day-dates b { font-weight: 600; }
 .day-dates strong { display: grid; place-items: center; padding: 0 1.5em; background: var(--lamp); font-weight: 620; transition: background 0.2s; }
 .day-dates:hover strong { background: #ffcb7e; }
@@ -100,7 +101,7 @@ dd { font-weight: 600; }
 .house { display: grid; grid-template-columns: 46vw 1fr; column-gap: clamp(32px, 7vw, 300px); padding-bottom: clamp(80px, 11vw, 420px); }
 .house-gate { grid-row: 1 / span 2; }
 .house-gate picture { aspect-ratio: 2 / 3; }
-figcaption { font-size: 0.86em; padding: 0.7em 0 0 var(--edge); color: var(--soft); }
+figcaption { font-size: var(--small); padding: 0.7em 0 0 var(--edge); color: var(--soft); }
 .house-text { align-self: center; padding: clamp(90px, 12vh, 260px) var(--edge) 0 0; }
 .house h2 { max-width: 10.5em; font-size: clamp(36px, 4.1vw, 164px); }
 .house h2 + p { margin-top: 1.4em; max-width: 31em; }
@@ -113,6 +114,7 @@ figcaption { font-size: 0.86em; padding: 0.7em 0 0 var(--edge); color: var(--sof
 .hours { margin-top: 1.2em; font-weight: 620; }
 .bread { position: relative; }
 .bread picture { height: min(100vh, 62vw); }
+.bread img { object-position: 66% 40%; }
 .bread::after { content: ''; position: absolute; inset: 78% 0 0; background: linear-gradient(0deg, rgb(15 10 8 / 0.7), rgb(15 10 8 / 0)); }
 .bread figcaption { z-index: 1; position: absolute; left: var(--edge); bottom: 1.2em; padding: 0; color: #fff; }
 
@@ -170,7 +172,7 @@ legend, .ask-guests > span, .ask-name > span { padding: 0; margin-bottom: 0.45em
 .ask-rooms label { position: relative; cursor: pointer; }
 .ask-rooms input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; appearance: none; border-radius: 3px; cursor: pointer; }
 .ask-rooms span { display: block; height: 100%; padding: 0.6em 0.85em 0.7em; border-radius: 3px; box-shadow: inset 0 0 0 1.5px #4c6977; font-weight: 600; line-height: 1.3; transition: background 0.15s; }
-.ask-rooms small { display: block; font-size: 0.86em; font-weight: 450; opacity: 0.85; }
+.ask-rooms small { display: block; font-size: var(--small); font-weight: 450; opacity: 0.85; }
 .ask-rooms input:hover + span { box-shadow: inset 0 0 0 1.5px #a9bcc5; }
 .ask-rooms input:checked + span { background: var(--paper); color: var(--ink); box-shadow: none; }
 .ask-row { display: grid; grid-template-columns: auto 1fr; gap: 8px 24px; margin-top: 1.3em; }
@@ -190,7 +192,7 @@ legend, .ask-guests > span, .ask-name > span { padding: 0; margin-bottom: 0.45em
   box-shadow: inset 0 0 0 1.5px #a9bcc5, inset 0 0 0 100px var(--night); transition: background-color 99999s;
 }
 .letter { align-self: stretch; padding: 1em 1.2em 1.1em; background: var(--deep); border-radius: 3px; }
-.letter-to { font-size: 0.86em; color: #a9bcc5; margin-bottom: 0.6em; }
+.letter-to { font-size: var(--small); color: #a9bcc5; margin-bottom: 0.6em; }
 .letter-text, .sent-text { white-space: pre-line; line-height: 1.42; overflow-wrap: anywhere; }
 .ask-end { align-self: start; }
 .ask-error { min-height: 1.5em; margin: 0 0 0.9em; color: var(--lamp); font-weight: 600; line-height: 1.35; }
@@ -210,6 +212,10 @@ footer { background: var(--deep); color: #dbe4e8; padding: clamp(48px, 5vw, 200p
 address { font-style: normal; }
 footer .fine { grid-column: 1 / -1; max-width: 62em; color: #a9bcc5; }
 
+/* Very large screens: small texts grow faster than the headlines. */
+@media (min-width: 2560px) {
+  :root { --t: min(28px + (100vw - 2560px) * 0.0148, 56px); --small: 0.93em; }
+}
 @media (max-width: 1079px) {
   #booking-slot { grid-template-columns: 1fr; }
   .cal { max-width: 34em; }

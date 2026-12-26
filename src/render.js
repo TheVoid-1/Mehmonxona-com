@@ -59,9 +59,10 @@ const roomText = (h, r) => `
 
 export function body(h) {
   const [firstRoom, ...rooms] = h.rooms;
-  const also = [['Booking.com', h.alsoOn.booking], ['Airbnb', h.alsoOn.airbnb]].filter(([, u]) => u);
+  const also = [['Booking.com', h.alsoOn.booking], ['Trip.com', h.alsoOn.tripcom], ['Agoda', h.alsoOn.agoda], ['Airbnb', h.alsoOn.airbnb]]
+    .filter(([, u]) => u).map(([n, u]) => `<a href="${esc(u)}" rel="noopener">${n}</a>`);
   const alsoHtml = also.length
-    ? `<p class="also">Also on ${also.map(([n, u]) => `<a href="${esc(u)}" rel="noopener">${n}</a>`).join(' and ')}</p>` : '';
+    ? `<p class="also">Also on ${also.join(', ').replace(/, (?=[^,]*$)/, ' and ')}</p>` : '';
   const { lat, lon, name: pointName } = h.place.point;
 
   return `
@@ -148,7 +149,7 @@ export function body(h) {
   </div>
 
   <!-- ═══ BOOKING SLOT: START ═══════════════════════════════════════════════
-       To use a channel manager later (for example TravelLine), replace the
+       To use a channel manager later (for example TravelLine or Exely), replace the
        whole <form> below, up to "BOOKING SLOT: END", with the code they give
        you. Nothing else on the page depends on it. See README. -->
   <form id="booking-slot" novalidate>

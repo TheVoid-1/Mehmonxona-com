@@ -49,14 +49,15 @@ npm run share
 
 **5. Credits.** Update `CREDITS.md` so it lists only the photos you use.
 
-## "Also on Booking.com / Airbnb"
+## "Also on Booking.com, Trip.com, Agoda, Airbnb"
 
-Paste the links into `alsoOn` in `src/house.js`. An empty link is not shown.
+Paste the owner's links into `alsoOn` in `src/house.js`: `booking`, `tripcom`, `agoda`, `airbnb`. An empty link is not shown.
 
-## Using a booking system later (for example TravelLine)
+## Using a booking system later (for example TravelLine or Exely)
 
 Today a request is only a message. Nobody pays, nothing is stored, and the owner answers by hand.
-If the owner gets a channel manager, it can take the place of the form:
+If the owner gets a channel manager, its booking form can take the place of ours. Two examples are
+TravelLine and Exely; Exely is based in Tashkent.
 
 1. Ask the company for their booking form code for a website.
 2. In `src/render.js` find `BOOKING SLOT: START` and `BOOKING SLOT: END`.

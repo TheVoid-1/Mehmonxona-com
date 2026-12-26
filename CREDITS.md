@@ -6,7 +6,8 @@ naming the author not required. No picture was made or altered with AI by us.
 
 The files are in `/photos`. The page shows them resized and cropped, and nothing was added to or
 removed from any picture. One was toned: `day-noon` has slightly lower contrast and colour, so that
-it sits calmly between the photos before and after it.
+it sits calmly between the photos before and after it. `bread` is cut on the right and at the bottom,
+so that the oven fills the picture.
 
 | File | What it shows | Author | Source |
 |---|---|---|---|

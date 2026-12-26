@@ -33,6 +33,8 @@ export default {
   // ── Links to the same house elsewhere. Empty = the link is not shown ───────
   alsoOn: {
     booking: '', // 'https://www.booking.com/hotel/uz/...'
+    tripcom: '', // 'https://www.trip.com/hotels/...'
+    agoda: '',   // 'https://www.agoda.com/...'
     airbnb: '',  // 'https://www.airbnb.com/rooms/...'
   },
 
